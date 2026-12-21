@@ -1,0 +1,9 @@
+host,finding,cvss,epss,known_exploited,exposure,criticality,found
+vpn-01,VPN gateway remote code execution,8.8,0.71,yes,internet,high,2026-12-10
+web-01,Outdated web framework,7.5,0.42,no,internet,high,2026-12-01
+db-02,Database privilege escalation,9.8,0.03,no,internal,high,2026-11-02
+lab-07,Remote code execution in test tool,9.8,0.05,no,isolated,low,2026-10-20
+mail-01,Mail server spoofing flaw,6.5,0.88,yes,internet,medium,2026-12-12
+hr-app,Stored cross-site scripting,6.1,0.02,no,internal,medium,2026-08-15
+print-03,Default printer password,7.2,0.10,no,internal,low,2026-11-25
+web-02,Weak TLS settings,5.3,0.01,no,internet,medium,2026-12-05
