@@ -1,9 +1,26 @@
 # vuln-queue
 
-A CVSS 9.8 on an isolated lab machine can usually wait. A 6.5 that attackers are
-already using on a public mail server can't. This script ranks scan findings with that in mind.
+A Python script that takes a list of security weaknesses found by a scan and puts them in the order to fix them.
 
-## How the score works
+## Contents
+
+- [The problem](#the-problem)
+- [How it works](#how-it-works)
+- [Run it](#run-it)
+- [Limits](#limits)
+- [Tests](#tests)
+
+## The problem
+
+Scanners rate each weakness by how severe it is (the CVSS score, out of 10). That alone doesn't say what to fix first. A 9.8 on an isolated lab machine can usually wait. A 6.5 that attackers are already using on a public mail server can't.
+
+## How it works
+
+It asks three questions about each finding:
+
+1. How bad is it?
+2. How likely is it to be attacked? (EPSS, a public estimate, or whether it is already being exploited)
+3. How much does that machine matter, and who can reach it?
 
 ```text
 base  = half CVSS severity + half likelihood of exploitation
